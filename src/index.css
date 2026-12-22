@@ -1,0 +1,275 @@
+@import "tailwindcss";
+@layer base {
+  dialog {
+    margin: auto;
+  }
+  button,
+  a {
+    color: inherit;
+  }
+  @font-face {
+    font-family: DM;
+    src: url(/DM.ttf);
+  }
+  * {
+    box-sizing: border-box;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    margin: 0;
+    font:
+      16px DM,
+      Arial;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  header,
+  footer {
+    padding: 22px 6%;
+  }
+  footer {
+    border-top: 1px solid #8885;
+    font-size: 13px;
+  }
+  nav {
+    gap: 3vw;
+    font-size: 14px;
+  }
+  a,
+  button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+    text-decoration: none;
+    border: 0;
+    background: none;
+    padding: 0;
+  }
+  nav a:hover,
+  nav button:hover {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+  }
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 26px;
+    padding: 15px 25px;
+    background: var(--ink);
+    color: var(--paper);
+    border-radius: 40px;
+    font: bold 14px DM;
+    transition: 0.2s;
+  }
+  .btn:hover {
+    transform: translateY(-3px);
+    opacity: 0.9;
+  }
+  h1,
+  h2,
+  h3,
+  p {
+    margin: 0;
+  }
+  h1,
+  h2,
+  h3 {
+    font: normal 8vw/0.99 Georgia;
+    letter-spacing: -0.055em;
+  }
+  h2 {
+    font-size: clamp(42px, 5vw, 90px);
+  }
+  h3 {
+    font-size: 30px;
+  }
+  p {
+    line-height: 1.6;
+    max-width: 430px;
+    margin: 24px 0;
+  }
+  small {
+    font: bold 11px DM;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  section {
+    padding: 6vw 6%;
+  }
+  article p {
+    font-size: 14px;
+    margin: 10px 0;
+  }
+  article button {
+    border-bottom: 1px solid;
+    padding: 6px 0;
+    font-weight: bold;
+    font-size: 14px;
+  }
+  dialog {
+    background: var(--paper);
+    color: var(--ink);
+    width: min(440px, 94%);
+    padding: 32px;
+    border: 0;
+    border-radius: 20px;
+  }
+  dialog::backdrop {
+    background: #12121099;
+    backdrop-filter: blur(6px);
+  }
+  dialog h3 {
+    margin: 16px 0 22px;
+  }
+  .close {
+    float: right;
+    font-size: 25px;
+  }
+  label {
+    display: block;
+    font-size: 14px;
+    margin: 14px 0;
+  }
+  input,
+  select {
+    display: block;
+    padding: 12px;
+    width: 100%;
+    border-radius: 8px;
+    background: white;
+    color: black;
+    font: 16px DM;
+    margin-top: 5px;
+    border: 1px solid #bbb;
+  }
+  dialog .btn {
+    width: 100%;
+    margin: 14px 0;
+  }
+  dialog p {
+    font-size: 14px;
+  }
+  .logo {
+    font: bold 34px Georgia;
+    letter-spacing: -2px;
+  }
+
+  body {
+    --ink: #121212;
+    --paper: #fff;
+    --n: 3;
+  }
+  .logo {
+    font: bold 33px DM;
+    letter-spacing: -2px;
+  }
+  .logo b {
+    color: #2839ed;
+  }
+  main {
+    background: #101ee1;
+    color: white;
+    display: grid;
+    grid-template-columns: 48% 52%;
+    align-items: center;
+  }
+  main img {
+    width: 100%;
+    display: block;
+    mask-image: linear-gradient(90deg, transparent, #000 10%);
+  }
+  main div {
+    padding: 48px 0 48px 12.5%;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: DM;
+    font-weight: bold;
+    letter-spacing: -0.065em;
+  }
+  h1 {
+    font-size: 8.2vw;
+    margin: 30px 0;
+    line-height: 0.92;
+  }
+  main .btn {
+    background: white;
+    color: black;
+  }
+  main p {
+    font-size: 18px;
+  }
+  article img {
+    border-radius: 16px;
+  }
+  aside {
+    display: flex;
+    align-items: center;
+    background: #111;
+    color: #fff;
+    gap: 6%;
+  }
+  aside img {
+    width: 48%;
+  }
+  aside div {
+    padding: 6% 6% 6% 0;
+  }
+  dialog .row {
+    margin: 22px 0;
+    gap: 8px;
+  }
+  dialog .row button {
+    background: #eee;
+    padding: 8px 12px;
+    border-radius: 8px;
+  }
+  @media (max-width: 850px) {
+    main {
+      display: flex;
+      flex-direction: column;
+    }
+    main div {
+      width: 100%;
+      padding: 40px 6% 0;
+    }
+    main img {
+      max-width: 530px;
+      mask-image: linear-gradient(transparent, #000 8%);
+    }
+    h1 {
+      font-size: 16vw;
+      margin: 20px 0;
+    }
+    aside {
+      display: block;
+    }
+    aside img {
+      width: 100%;
+    }
+    aside div {
+      padding: 8%;
+    }
+  }
+
+  @media (max-width: 850px) {
+    section {
+      padding: 54px 6%;
+    }
+    header .btn {
+      padding: 12px 17px;
+    }
+    footer {
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-size: 15vw;
+    }
+  }
+  @media (max-width: 530px) {
+  }
+}
